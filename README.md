@@ -11,6 +11,8 @@ analytics, loan investigation, collection prioritization, and governed AI
 integration patterns. It is designed to run quickly without Docker,
 external banking services, or an AI model.
 
+![ArthaLoan AI executive overview](docs/screenshots/01-overview.png)
+
 All records are deterministic synthetic demo data. The application is for
 demonstration and decision support only: it does not make lending
 decisions, contact borrowers, or initiate account-changing actions. Do
