@@ -98,6 +98,12 @@ SERVER_PORT=8090 ./demo.sh
 No database, Docker, Ollama installation, or API key is needed for the
 default demo.
 
+## UI journey
+
+Follow the [ArthaLoan AI UI journey](docs/UI-JOURNEY.md) for the
+recommended screenshot-based walkthrough of portfolio analytics, loan
+investigation, collections, AI assistance, RAG, MCP, and optional Ollama.
+
 ## What the demo includes
 
 - **Portfolio dashboard** — filterable repayment metrics, delinquency
